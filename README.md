@@ -9,12 +9,17 @@ tools, and methodologies.
 - Publicly available information
 - Research, journalism, defensive security
 
+## 📚 Documentation
+- [Methodology](docs/methodology.md)
+
+## 🛠️ Tools
+- [Username Enumeration](tools/usernames.md)
+
 ## Maintainer
 Eren  
 https://github.com/irooteren
 
 ## License
-
 MIT LICENSE
 
 
