@@ -28,20 +28,20 @@ Before using tools, always do manual searches.
 
 ### 🔎 Search Engine Queries
 Use quotes to find exact matches:
-
+```bash
 "darkwolf23"
 "darkwolf_23"
 "darkwolf23_"
-
+```
 
 
 Platform-specific searching:
-
+```bash
 site:github.com "darkwolf23"
 site:reddit.com "darkwolf23"
 site:twitter.com "darkwolf23"
 site:instagram.com "darkwolf23"
-
+```
 
 
 ---
@@ -73,17 +73,20 @@ https://github.com/soxoj/maigret
 
 
 #### Install
-sudo apt install python3-pip
-pip3 install maigret
-
+```bash
+- sudo apt install python3-pip
+- pip3 install maigret
+```
 
 #### Run
+```bash
 maigret darkwolf23
-
+```
 
 #### Save results
+```bash
 maigret darkwolf23 --json result.json
-
+```
 This produces a list of found accounts with confidence levels.
 
 
@@ -103,14 +106,16 @@ https://github.com/snooppr/snoop
 
 
 #### Install
-git clone https://github.com/snooppr/snoop
-cd snoop
-pip3 install -r requirements.txt
-
+```bash
+- git clone https://github.com/snooppr/snoop
+- cd snoop
+- pip3 install -r requirements.txt
+```
 
 #### Run
+```bash
 python3 snoop.py darkwolf23
-
+```
 Why it’s useful:
 - Uses fingerprinting
 - Reduces false positives
@@ -126,14 +131,16 @@ https://github.com/sherlock-project/sherlock
 
 
 #### Install
-git clone https://github.com/sherlock-project/sherlock
-cd sherlock
-pip3 install -r requirements.txt
-
+```bash
+- git clone https://github.com/sherlock-project/sherlock
+- cd sherlock
+- pip3 install -r requirements.txt
+```
 
 #### Run
+```bash
 python3 sherlock darkwolf23
-
+```
 ⚠️ Note:  
 Sherlock often shows false positives — always verify manually.
 
